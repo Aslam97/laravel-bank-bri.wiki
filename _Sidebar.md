@@ -1,0 +1,1 @@
+1. [Installation](https://github.com/Aslam97/laravel-bank-bri/wiki/Installation)
