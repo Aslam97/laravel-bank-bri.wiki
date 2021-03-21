@@ -18,4 +18,6 @@ php artisan vendor:publish --provider="Aslam\Bri\Providers\BriServiceProvider"
 
 ### Facades
 
-### `use BriAPI` This package also exposes a helper function you can use if you are not a fan of Facades using `briapi()`
+### `use BriAPI` 
+This package also exposes a helper function you can use if you are not a fan of Facades using 
+### `briapi()`
