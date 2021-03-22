@@ -1,5 +1,3 @@
-Generates a token that must be included with every API call. Put this token in the `Authorization` attribute in the Header.
-
 ### Facades
 
 ```php
