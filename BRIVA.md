@@ -1,4 +1,4 @@
-## API
+## API BRIVA (BRI Virtual Account)
 
 - [Create BRIVA](#create-briva)
 - [Show BRIVA](#show-briva)
