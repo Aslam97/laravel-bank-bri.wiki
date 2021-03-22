@@ -15,6 +15,22 @@ Configuration file you can publish it with the following Artisan command
 ```bash
 php artisan vendor:publish --provider="Aslam\Bri\Providers\BriServiceProvider"
 ```
+### Response
+The API method returns an instance of `\Aslam\Bri\Response`, which provides a variety of methods that may be used to inspect the response:
+
+```php
+method()->body() : string;
+method()->toJson() : array|mixed;
+method()->collect() :  // Illuminate\Support\Collection;
+method()->status() : int;
+method()->ok() : bool;
+method()->successful() : bool;
+method()->failed() : bool;
+method()->serverError() : bool;
+method()->clientError() : bool;
+method()->header($header) : string;
+method()->headers() : array;
+```
 
 ### Facades
 
