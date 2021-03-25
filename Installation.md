@@ -7,7 +7,7 @@ Laravel Bank BRI requires [PHP](https://php.net) 7.2-8.0. This particular versio
 Require this package with composer.
 
 ```bash
-composer require aslam/bank-bri
+composer require aslam/laravel-bank-bri
 ```
 
 Configuration file you can publish it with the following Artisan command
