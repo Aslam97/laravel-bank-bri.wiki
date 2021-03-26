@@ -3,7 +3,7 @@
 Do this before call api `transfer` to validate `sourceAccount (rekening sumber)` and `beneficiaryaccount (rekening tujuan)`
 
 ### **Note***
-> if `sourceAccount` or `beneficiaryaccount` is less than 15 add `0` in front of it. Example: 020601000003301
+> if `sourceAccount` or `beneficiaryaccount` is less than 15 add `0` in front of it. Example: 020601000003301 (ALREADY HANDLE IN THIS PACKAGE)
 
 ```php
 /**
